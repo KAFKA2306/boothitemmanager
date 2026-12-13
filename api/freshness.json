@@ -1,11 +1,11 @@
 {
-  "catalog_items": 54444,
-  "changed_items": 43,
+  "catalog_items": 54474,
+  "changed_items": 48,
   "known_item_refresh_cycle_hours": 113.5,
-  "last_catalog_change_at": "2026-12-13T02:22:22Z",
+  "last_catalog_change_at": "2026-12-13T16:25:28Z",
   "new_items": 30,
   "refresh_interval_minutes": 15,
   "schema_version": 1,
   "source": "https://booth.pm",
-  "unavailable_items": 3
+  "unavailable_items": 4
 }
