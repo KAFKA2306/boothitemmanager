@@ -2127,7 +2127,7 @@
     "Standard Build",
     "Tall Build"
   ],
-  "catalog_shards": 11,
+  "catalog_shards": 12,
   "categories": [
     {
       "aliases": [
@@ -2944,5 +2944,5 @@
     "Yami Kawaii",
     "Yume Kawaii"
   ],
-  "updated_at": "2026-12-19T14:48:19Z"
+  "updated_at": "2026-12-19T18:58:20Z"
 }
